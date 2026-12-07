@@ -4,19 +4,35 @@
     <meta charset="UTF-8">
     <title>삿포로 눈 축제(Sapporo Snow Festival/さっぽろ雪まつり)</title>
 <style>
+body, html {
+	width : 100%;
+	margin : 0;
+	}
 header {
-	display : flex;
-	align-items : center;
-	width: 100%; 
-	padding : 10px 20px;
-	box-sizing : border-box
+	display: flex; 
+	justify-content : space-between;
+	align-items: center;
+	width: 100%;
+	height : 100%; 
+	padding: 10px 20px;
+	box-sizing: border-box;
+	background-color : #FFFFFF;
+	}
+pre {
+	white-space : pre-wrap;
+	word-break : keep-all;
+	line-height : 1.6;
+	margin-right : 50px;
+	margin-bottom : 0;
+	margin-top : 0;
+	font-family: inherit;
 	} 
 .logo {
 	flex : 1;
 	}
 .search {
 	    display : flex;
-	    justify-center;
+	   justify-content: flex-end;
 	   }
 .nav-links {
 	      flex : 1;
@@ -28,10 +44,10 @@ header {
 		text-decoration : none;
 		font-weight : bold;
 		}
-.Busanfire {
+.JSSF {
 	       text-align: center;
 		}
-.Busanfire img {
+.JSSF img {
 		margin-left: auto;
 		margin-right: auto;
 		width: 700px; 	
@@ -43,6 +59,22 @@ header {
 .ex p {
 	font-size : 19.5px;
 	}
+section {
+	   background-color : #F0F9FF;
+	  }
+footer { 
+	  clear: both; 
+          font-size:20px;
+	  background-color : #F0F9FF;
+	  }
+footer p{
+	    margin : 0;
+	    margin-left: 50px;
+	    color : #0284C7;
+	   }
+hr {
+     margin : 0;
+    }
  </style>
 </head>
 <body>
@@ -58,13 +90,14 @@ header {
 	<div class ="nav-links">
 	<a href="Festival_List.html" style ="color:black; font-size : 20px;">축제 목록</a>
 	<a href="Festival_month.html" style ="color:black; font-size : 20px;">축제월별달력</a>
+	<a style= "color:black; font-size : 20px;" href="My.html">내 소개</a>
 	</div>
 </header>
-<hr>
+<hr style="margin : 0;">
 <section>
-<h3 style ="font-size : 30px; margin-left: 15px;">삿포로 눈 축제</h3>
-<h4 style ="margin-top: -30px; font-size : 18px; margin-left: 15px;">Sapporo Snow Festival</h4>
-<div class = "Busanfire">
+<h3 style ="margin-top : 0; font-size : 30px; margin-left: 30px;">삿포로 눈 축제</h3>
+<h4 style ="margin-top: -30px; font-size : 18px; margin-left: 30px;">Sapporo Snow Festival</h4>
+<div class = "JSSF">
 	<img src ="./JPG/SAPPORO_snow.jpg"><!--https://www.travelnbike.com/news/articleView.html?idxno=74288-->
 	<p style ="font-size : 19.5px;"> <strong>삿포로 눈 축제 사진</strong></p>
 </div>
@@ -86,10 +119,10 @@ header {
 	<p>매년 2월 초</p>
 	<h4 style ="font-size: 20px;">공식 사이트</h4>
 	<hr style ="margin-top:-20px; margin-right: 50px">
-	<a href="https://www.sapporo.travel/ko/"><p>https://www.sapporo.travel/ko/ 삿포로 공식 관광 한국어 사이트</p></a>
+	<a style="font-size : 19.5px;" href="https://www.sapporo.travel/ko/">https://www.sapporo.travel/ko/ 삿포로 공식 관광 한국어 사이트</a>
 	<h4 style ="font-size: 20px;">축제 설명</h4>
-	<hr style ="margin-top:-20px; margin-right: 50px">
-	<pre style="font-size:25px"><strong style="color : #0284C7;">삿포로 눈 축제</strong>는 일본 홋카이도 삿포로시에서 매년 2월 초에 열리는 겨울 축제로서 현지에서는 '삿포로 유키마쓰리(さっぽろ雪まつり)'라고 불립니다. 
+	<hr style ="margin-top:-20px; margin-right: 50px">	
+<pre style="font-size:25px"><strong style="color : #0284C7;">삿포로 눈 축제</strong>는 일본 홋카이도 삿포로시에서 매년 2월 초에 열리는 겨울 축제로서 현지에서는 '삿포로 유키마쓰리(さっぽろ雪まつり)'라고 불립니다. 
 브라질 리우데자네이루의 리우 카니발과 독일의 옥토버페스트와 함께 세계 3대 축제라 불립니다.
 이 축제는 1950년에 지역 중·고등학생들이 미술 교사의 지도 아래 눈으로 만든 조각 6개를 오도리 공원에 전시한 데서 시작되었습니다.
 지금은 해마다 국내외에서 약 200만 명 이상이 찾는 삿포로 최대의 겨울 행사로 성장하였으며, 2026년 제 76회 축제에는 약 254만 명이 다녀갔습니다.
@@ -101,7 +134,7 @@ header {
 </section>
 <hr>
 <footer>
-<a style= "color:blue" href="My.html"><p>내 소개<p></a>
+<p>[삿포로 눈축제사이트]</p>
 </footer>
 </body>
 </html> 

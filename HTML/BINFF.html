@@ -6,15 +6,27 @@
 <style>
 body, html {
 	width : 100%;
-	height : 100%;
-	background-color :
+	margin : 0;
 	}
+pre {
+	white-space : pre-wrap;
+	word-break : keep-all;
+	line-height : 1.6;
+	margin-right : 50px;
+	font-family: inherit;
+	}
+section {
+	   background-color: #FBF6EC;	 
+	   margin : 0;
+	  }
 header {
-	display : flex;
-	align-items : center;
-	width: 100%; 
-	padding : 10px 20px;
-	box-sizing : border-box;
+	display: flex; 
+	justify-content : space-between;
+	align-items: center;
+	width: 100%;
+	height : 100%; 
+	padding: 10px 20px;
+	box-sizing: border-box;
 	background-color : #FFFFFF;
 	} 
 .logo {
@@ -22,7 +34,7 @@ header {
 	}
 .search {
 	    display : flex;
-	    justify-center;
+	    justify-content: flex-end;
 	   }
 .nav-links {
 	      flex : 1;
@@ -46,6 +58,18 @@ header {
 .ex {
       margin-left: 50px;
      }
+footer { 
+	  clear: both; 
+          font-size:20px;
+	  background-color: #FBF6EC;
+	  }
+footer p{
+	    margin : 0;
+	    margin-left: 50px;
+	   }
+hr {
+     margin : 0;
+    }
  </style>
 </head>
 <body>
@@ -61,12 +85,13 @@ header {
 	<div class ="nav-links">
 	<a href="Festival_List.html" style ="color:black; font-size : 20px;">축제 목록</a>
 	<a href="Festival_month.html" style ="color:black; font-size : 20px;">축제월별달력</a>
+	<a style= "color:black; font-size : 20px;" href="My.html">내 소개</a>
 	</div>
 </header>
 <hr>
 <section>
-<h3 style ="font-size : 30px; margin-left: 15px;">부산 불꽃 축제</h3>
-<h4 style ="margin-top: -30px; font-size : 18px; margin-left: 15px;">부산광역시의 대표적인 불꽃 축제</h4>
+<h3 style ="font-size : 30px; margin-left: 30px; margin-top : 0;">부산 불꽃 축제</h3>
+<h4 style ="margin-top: -30px; font-size : 18px; margin-left: 30px;">부산광역시의 대표적인 불꽃 축제</h4>
 <div class = "Busanfire">
 	<img src ="./JPG/BINFFP.jpg"> <!--https://www.busanfireworks.com/photo-->
 	<p style="font-size : 19.5px;"> <strong>2026년 부산 불꽃 축제 장면</strong></p>
@@ -82,17 +107,17 @@ header {
 	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">국가</p> 
 	<p style="font-size : 19.5px;">대한민국</p>
 	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">지역</p>
-	<p style="font-size : 19.5px;">부산광역시 광안리
+	<p style="font-size : 19.5px;">부산광역시 광안리</p>
 	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">장소</p>
 	<p style="font-size : 19.5px;">광안리해수욕장 일원</p>
 	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">시기</p>
 	<p style="font-size : 19.5px;">매년 11월 첫째 주 토요일</p>
 <h4 style ="font-size: 20px;">공식 사이트</h4>
 	<hr style ="margin-top:-20px; margin-right: 50px">
-	<a href="https://busanfireworks.com/"><p style="font-size : 19.5px;">https://busanfireworks.com/부산불꽃축제</p></a>
+	<a style="font-size : 19.5px;" href="https://busanfireworks.com/">https://busanfireworks.com/부산불꽃축제</a>
 	<h4 style ="font-size: 20px;">축제 설명</h4>
 	<hr style ="margin-top:-20px; margin-right: 50px">
-	<pre style ="width : 100% hefont-size: 25px;"><strong style="color : #F59E0B;">부산 불꽃 축제</strong>는 부산광역시에서 주최하고 부산축제조직위원회에서 주관하는 불꽃 놀이 축제입니다. 
+	<pre style ="margin : 0; font-size: 25px;"><strong style="color : #F59E0B;">부산 불꽃 축제</strong>는 부산광역시에서 주최하고 부산축제조직위원회에서 주관하는 불꽃 놀이 축제입니다. 
 2005년에 열린 부산 APEC정상회의를 기념해 시작된 축제로서 2026년 현재 21회를 맞이하였습니다.
 서울세계불꽃축제와 더불어 한국의 양대 불꽃축제 중 하나로 손꼽히며, 대한민국의 최대 규모의 불꽃축제며 부산광역시의 대표적인 관광상품입니다.
 부산 불꽃축제는 매년 가을 부산 광안리해수욕장 일원에서 매년 11월 초에 개최되며 2026년에는 11월 7일에 개최되었습니다. 
@@ -102,7 +127,12 @@ header {
 </section>
 <hr>
 <footer>
-<a style= "color:blue" href="My.html"><p>내 소개<p></a>
+<p>[부산불꽃축제 사이트]</p>
 </footer>
 </body>
 </html> 
+
+
+<!--기타 참고 사이트-->
+<!--https://www.w3schools.com/cssref/css3_pr_word-break.php-->
+<!--https://www.w3schools.com/cssref/pr_text_white-space.php-->
