@@ -63,13 +63,37 @@ footer {
           font-size:20px;
 	  background-color: #FBF6EC;
 	  }
-footer p{
+footer a{
 	    margin : 0;
 	    margin-left: 50px;
+	    text-decoration : none;
 	   }
 hr {
      margin : 0;
     }
+.info-video-box {
+		     display : flex;
+		     justify-content : space-between;
+		     align-items : center;
+		     margin-right : 50px;
+		     gap : 40px;
+		     }
+.info-text {
+    flex: 1;
+}
+.info-video {
+	       flex : 1;
+	       display : flex;
+	       flex-direction : column;
+	       align-items : center;
+		margin-right : 30%;
+	       }
+.info-video iframe {
+			width : 560px;
+			height : 315px;
+			border-radius : 10px;
+			box-shadow : 0 4px 10px rgba(0, 0, 0, 0.15);
+			}
  </style>
 </head>
 <body>
@@ -96,25 +120,36 @@ hr {
 	<img src ="./JPG/BINFFP.jpg"> <!--https://www.busanfireworks.com/photo-->
 	<p style="font-size : 19.5px;"> <strong>2026년 부산 불꽃 축제 장면</strong></p>
 </div>
-	<div class = "ex">
+<div class = "ex">
 	<h4 style ="font-size: 20px;">명칭</h4>
 	<hr style = "margin-top:-20px; margin-right: 50px">
 	<p style="font-size:19.5px;">부산불꽃축제(Busan Fireworks Festival)</p>
-	<h4 style ="font-size: 20px;">대륙/국가/지역/장소/시기</h4>
+
+	<h4 style ="font-size: 20px;">대륙/국가/지역/장소/시기/축제영상</h4>
 	<hr style ="margin-top:-20px; margin-right: 50px">
-	<p style="white-space: nowrap; text-align:center; width:55px; border: 2px solid black; font-size:20px;">대륙</p>
-	<p style="font-size : 19.5px;">아시아</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">국가</p> 
-	<p style="font-size : 19.5px;">대한민국</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">지역</p>
-	<p style="font-size : 19.5px;">부산광역시 광안리</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">장소</p>
-	<p style="font-size : 19.5px;">광안리해수욕장 일원</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">시기</p>
-	<p style="font-size : 19.5px;">매년 11월 첫째 주 토요일</p>
-<h4 style ="font-size: 20px;">공식 사이트</h4>
+<div class="info-video-box">
+	<div class="info-text">
+		<p style="white-space: nowrap; text-align:center; width:55px; border: 2px solid black; font-size:20px;">대륙</p>
+		<p style="font-size : 19.5px;">아시아</p>
+		<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">국가</p> 
+		<p style="font-size : 19.5px;">대한민국</p>
+		<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">지역</p>
+		<p style="font-size : 19.5px;">부산광역시 광안리</p>
+		<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">장소</p>
+		<p style="font-size : 19.5px;">광안리해수욕장 일원</p>
+		<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">시기</p>
+		<p style="font-size : 19.5px;">매년 11월 첫째 주 토요일</p>
+	</div>
+	<div class="info-video">
+		<iframe src="https://www.youtube.com/embed/zTcCsq1bUV8?si=mPVrZXkFHtKX2iST" title="YTN 부산불꽃축제 영상" frameborder="0" allowfullscreen></iframe>
+		<p style="font-size : 16px; margin-top: 10px;"><strong>▲ YTN 부산 불꽃축제 Live</strong></p> <!--로컬에서는 돌아가지 않습니다-->
+	</div>
+</div>
+
+ 	<h4 style ="font-size: 20px;">공식 사이트</h4>
 	<hr style ="margin-top:-20px; margin-right: 50px">
 	<a style="font-size : 19.5px;" href="https://busanfireworks.com/">https://busanfireworks.com/부산불꽃축제</a>
+
 	<h4 style ="font-size: 20px;">축제 설명</h4>
 	<hr style ="margin-top:-20px; margin-right: 50px">
 	<pre style ="margin : 0; font-size: 25px;"><strong style="color : #F59E0B;">부산 불꽃 축제</strong>는 부산광역시에서 주최하고 부산축제조직위원회에서 주관하는 불꽃 놀이 축제입니다. 
@@ -123,11 +158,12 @@ hr {
 부산 불꽃축제는 매년 가을 부산 광안리해수욕장 일원에서 매년 11월 초에 개최되며 2026년에는 11월 7일에 개최되었습니다. 
 광안리해수욕장 앞바다와 광안대교를 배경으로  약 8만 발의 불꽃이 한 시간 동안 밤 하늘을 수놓고, 광안대교의 화려한 조명과 음악이 어우러져 축제를 더욱 아름답게 만듭니다. 
 올해는 약 120만 명의 관람객이 축제를 찾아왔습니다.</pre>
-	</div>
+</div>	
 </section>
 <hr>
 <footer>
-<p>[부산불꽃축제 사이트]</p>
+<a style="color : black" href="BINFF.html">[부산불꽃축제 사이트]</a>
+<a style="color : black;" href="index.html">[메인으로]</a>
 </footer>
 </body>
 </html> 

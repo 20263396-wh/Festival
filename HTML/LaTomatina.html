@@ -68,14 +68,38 @@ footer {
           font-size:20px;
 	  background-color : #FFD0C8;
 	  }
-footer p{
+footer a{
 	  margin :0;
 	  margin-left: 50px;
 	  color : #DC2626;
+	  text-decoration : none;
 	  }
 hr {
      margin :0;
     }
+.info-video-box {
+		     display : flex;
+		     justify-content : space-between;
+		     align-items : center;
+		     margin-right : 50px;
+		     gap : 40px;
+		    }
+.info-text {
+	     flex : 1;
+	    }
+.info-video {
+		flex : 1;
+		display : flex;
+		flex-direction : column;
+		align-items : center;
+		margin-right : 30%;
+		}
+.info-video iframe {
+			width : 560px;
+			height : 315px;
+			border-radius : 10px;
+			box-shadow : 0 4px 10px rgba(0, 0, 0, 0.15);
+			}
  </style>
 </head>
 <body>
@@ -103,22 +127,31 @@ hr {
 	<img src ="./JPG/Latomatina.jpg"><!--https://latomatina.info/galeria-la-tomatina-2026/148-->
 	<p style="font-size : 19.5px;"> <strong>라 토마티나 공식 사진 2026_148</strong></p>
 </div>
-	<div class = "ex">
+<div class = "ex">
 	<h4 style ="font-size: 20px;">명칭</h4>
 	<hr style = "margin-top:-20px; margin-right: 50px">
 	<p>라 토마티나 페스티벌(토마토 축제)(La Tomatina)</p>
-	<h4 style ="font-size: 20px;">대륙/국가/지역/장소/시기</h4>
+	
+	<h4 style ="font-size: 20px;">대륙/국가/지역/장소/시기/축제영상</h4>
 	<hr style ="margin-top:-20px; margin-right: 50px">
-	<p style="white-space: nowrap; text-align:center; width:55px; border: 2px solid black; font-size:20px;">대륙</p>
-	<p>유럽</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">국가</p> 
-	<p>스페인</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">지역</p>
-	<p>발렌시아주 부뇰</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">장소</p>
-	<p>발렌시아주 부뇰</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">시기</p>
-	<p>매년 8월 마지막 수요일</p>
+	<div class="info-video-box">
+		<div class="info-text">
+			<p style="white-space: nowrap; text-align:center; width:55px; border: 2px solid black; font-size:20px;">대륙</p>
+			<p>유럽</p>
+			<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">국가</p> 
+			<p>스페인</p>
+			<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">지역</p>
+			<p>발렌시아주 부뇰</p>
+			<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">장소</p>
+			<p>발렌시아주 부뇰</p>
+			<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">시기</p>
+			<p>매년 8월 마지막 수요일</p>
+		</div>
+		<div class="info-video">
+			<iframe src="https://www.youtube.com/embed/SdhQ33LxudY?si=UQ7nn9PuZRuaLmAM" title="KBS [월드24/오늘 한컷] 스페인 토마토 축제 영상" frameborder="0" allowfullscreen></iframe>
+			<p style="font-size : 16px; margin-top: 10px;"><strong>▲ KBS [월드24/오늘 한컷] 스페인 토마토 축제</strong></p>
+		</div>
+	</div>
 	<h4 style ="font-size: 20px;">공식 사이트</h4>
 	<hr style ="margin-top:-20px; margin-right: 50px">
 	<a href="https://latomatina.info/"><p>https://latomatina.info/라 토마티나 공식사이트</p></a>
@@ -132,11 +165,12 @@ hr {
 기름을 칠한 긴 기둥 꼭대기에 햄 조각을 매달려 있으며, 참가자들이 기둥을 타고 올라가 햄을 떨어뜨리게 하는 것이 목표로 합니다.
 누군가 햄을 떨어뜨리는데 성공하면 축제의 하이라이트인 대규모 토마토 싸움이 본격적으로 시작됩니다.
 스페인 부뇰에서 토마토 축제를 참가한다면 인원 제한이 있으므로 반드시 사전에 유료 티켓을 예약하고 가야합니다. </pre>
-	</div>
+</div>
 </section>
 <hr>
 <footer>
-<p>[스페인 토마토축제사이트]</p>
+<a href="LaTomatina.html">[스페인 토마토축제사이트]</a>
+<a style="color : black;" href="index.html">[메인으로]</a>
 </footer>
 </body>
 </html> 

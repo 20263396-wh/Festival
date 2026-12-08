@@ -67,14 +67,38 @@ footer {
           font-size:20px;
           background-color : #F0FDF4;
 	  }
-footer p{
+footer a{
 	    margin : 0;
 	    margin-left: 50px;
     	    color : #15803D;
+	    text-decoration : none;
 	   }
 hr {
      margin : 0;
     }
+.info-video-box {
+		     display : flex;
+		     justify-content : space-between;
+		     align-items : center;
+		     margin-right : 50px;
+		     gap : 40px;
+		    }
+.info-text {
+	     flex : 1;
+	    }
+.info-video {
+		flex : 1;
+		display : flex;
+		flex-direction : column;
+		align-items : center;
+		margin-right : 30%;
+		}
+.info-video iframe {
+			width : 560px;
+			height : 315px;
+			border-radius : 10px;
+			box-shadow : 0 4px 10px rgba(0, 0, 0, 0.15);
+			}
  </style>
 </head>
 <body>
@@ -101,23 +125,32 @@ hr {
 	<img src ="./JPG/QIBF.jpg"><!--https://blog.naver.com/myrealtrip/223941643208-->
 	<p style="font-size : 19.5px;"> <strong>중국 칭다오 국제 맥주 축제 사진</strong></p>
 </div>
-	<div class = "ex">
+<div class = "ex">
 	<h4 style ="font-size: 20px;">명칭</h4>
 	<hr style = "margin-top:-20px; margin-right: 50px">
 	<p>칭다오 국제 맥주 축제(青岛国际啤酒节)</p>
-	<h4 style ="font-size: 20px;">대륙/국가/지역/장소/시기</h4>
+
+	<h4 style ="font-size: 20px;">대륙/국가/지역/장소/시기/축제영상</h4>
 	<hr style ="margin-top:-20px; margin-right: 50px">
-	<p style="white-space: nowrap; text-align:center; width:55px; border: 2px solid black; font-size:20px;">대륙</p>
-	<p>아시아</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">국가</p> 
-	<p>중국</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">지역</p>
-	<p>중국 칭다오시</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">장소</p>
-	<p>칭다오 금사탄 맥주성</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">시기</p>
-	<p>2026년 07월 15일 ~ 08월 15일 (30일간) 매년 여름</p>
+	<div class="info-video-box">
+		<div class="info-text">
+			<p style="white-space: nowrap; text-align:center; width:55px; border: 2px solid black; font-size:20px;">대륙</p>
+			<p>아시아</p>
+			<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">국가</p> 
+			<p>중국</p>
+			<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">지역</p>
+			<p>중국 칭다오시</p>
+			<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">장소</p>
+			<p>칭다오 금사탄 맥주성</p>
+			<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">시기</p>
+			<p>2026년 07월 15일 ~ 08월 15일 (30일간) 매년 여름</p>
+		</div>
+		<div class="info-video">
+			<iframe src="https://www.youtube.com/embed/idxWreHy7ro?si=ROjwR4TaxLUD7yUx" title="JTBC 톡파원25시 칭다오 국제 맥주 축제편 영상" frameborder="0" allowfullscreen></iframe>
+			<p style="font-size : 16px; margin-top : 10px;"><strong>▲JTBC 톡파원25시 칭다오 국제 맥주 축제편</strong></p>
 	<h3 style ="font-size: 20px;">축제 설명</h3>
+	</div>
+</div>
 	<hr style ="margin-right: 50px">
 	<pre style ="font-size: 25px;"><strong style ="color : #15803D;">중국 칭다오국제맥주축제(青岛国际啤酒节)</strong>는 칭다오에서 매년 여름에 열리는 중국의 대표적인 맥주 축제입니다.
 2026년 기준 제36회로 2026년 7월 17일 부터 8월 15일까지 30일간 개최되었으며, 메인 행사인 금사탄 맥주성을 비롯해 라오산과 구시가지에도 여러 행사장이 마련되었습니다.
@@ -127,7 +160,8 @@ hr {
 </section>
 <hr>
 <footer>
-<p>[중국 칭다오국제맥주축제사이트]</p>
+<a href="CQIBF.html">[중국 칭다오국제맥주축제사이트]</a>
+<a style="color : black;" href="index.html">[메인으로]</a>
 </footer>
 </body>
 </html> 

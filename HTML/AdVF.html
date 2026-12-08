@@ -71,11 +71,35 @@ footer {
           font-size:20px;
 	  background-color :  #fff3d9;
 	  }
-footer p{
+footer a{
 	    margin : 0;
 	    margin-left: 50px;
 	    color : #991B1B;
+	    text-decoration : none;
 	   }
+.info-video-box {
+		     display : flex;
+		     justify-content : space-between;
+		     align-items : center;
+		     margin-right : 50px;
+		     gap : 40px;
+		    }
+.info-text {
+	     flex : 1;
+	    }
+.info-video {
+		flex : 1;
+		display : flex;
+		flex-direction : column;
+		align-items : center;
+		margin-right : 30%;
+		}
+.info-video iframe {
+			width : 560px;
+			height : 315px;
+			border-radius : 10px;
+			box-shadow : 0 4px 10px rgba(0, 0, 0, 0.15);
+			}
  </style>
 </head>
 <body>
@@ -102,22 +126,31 @@ footer p{
 	<img src ="./JPG/Verona_Opera.jpg"><!--https://www.arena.it/en/arena-verona-opera-festival/tickets/?_gl=1*kcyliu*_up*MQ..*_ga*NjYwNjA4NDg5LjE3OTQ5ODM5Mjg.*_ga_QXHL0M1F8G*czE3OTQ5ODM5MjckbzEkZzAkdDE3OTQ5ODM5MjckajYwJGwwJGgw-->
 	<p style="font-size : 19.5px;"> <strong>2027년 아레나 디 베로나 페스티벌 공식 사진</strong></p>
 </div>
-	<div class = "ex">
+<div class = "ex">
 	<h4 style ="font-size: 20px;">명칭</h4>
 	<hr style = "margin-top:-20px; margin-right: 50px">
 	<p>아레나 디 베로나 페스티벌(Arena di Verona Festival)</p>
-	<h4 style ="font-size: 20px;">대륙/국가/지역/장소/시기</h4>
+	
+	<h4 style ="font-size: 20px;">대륙/국가/지역/장소/시기/축제영상</h4>
 	<hr style ="margin-top:-20px; margin-right: 50px">
-	<p style="white-space: nowrap; text-align:center; width:55px; border: 2px solid black; font-size:20px;">대륙</p>
-	<p>유럽</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">국가</p> 
-<p>이탈리아</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">지역</p>
-	<p>이탈리아 베로나시</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">장소</p>
-	<p>아레나 디 베로나(원형 경기장)</p>
-	<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">시기</p>
-	<p>매년 여름 6월~9월까지</p>
+	<div class="info-video-box">
+		<div class="info-text">
+			<p style="white-space: nowrap; text-align:center; width:55px; border: 2px solid black; font-size:20px;">대륙</p>
+			<p>유럽</p>
+			<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">국가</p> 
+			<p>이탈리아</p>
+			<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">지역</p>
+			<p>이탈리아 베로나시</p>
+			<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">장소</p>
+			<p>아레나 디 베로나(원형 경기장)</p>
+			<p style="text-align:center; width:55px; border: 2px solid black; font-size:20px;">시기</p>
+			<p>매년 여름 6월~9월까지</p>
+		</div>
+		<div class="info-video">
+			<iframe src="https://www.youtube.com/embed/ZmhUt64bul8?si=J_bHFLHMJtAy-_4_" title="KBS 트레블-걸어서 세계속으로 - 베로나 아레나의 오페라'아이다'영상" frameborder="0" allowfullscreen></iframe>
+			<p style=font-size : 16px; margin-top : 10px;"><strong>▲KBS 트레블-걸어서 세계속으로 - 베로나 아레나의 오페라'아이다'</strong></p>
+	</div>
+</div>
 	<h4 style ="font-size: 20px;">공식 사이트</h4>
 	<hr style ="margin-top:-20px; margin-right: 50px">
 	<a href="https://www.arena.it/en/"><p>https://www.arena.it/en/베로나 오페라 축제공식 사이트</p></a>
@@ -130,11 +163,12 @@ footer p{
 해가 지고 공연이 시작되기 전, 관객이 입장할때 받은 작은 초에 일제히 불을 붙이는 전통이 있습니다.
 수만 개의 촛불이 어두운 고대 경기장을 수놓으며 밤하늘의 별처럼 낭만적인 장관을 연출하는 것이 하이라이트 입니다.
 여름 6월~9월 쯤에 이탈리아를 여행을 한다면 아레나 디 베로나경기장에서 오페라 공연을 즐겨 보면 아름다움을 느낄수 있습니다.</pre>
-	</div>
+</div>
 </section>
 <hr>
 <footer>
-<p>[베로나오페라축제사이트]</p>
+<a href="AdVF.html">[베로나오페라축제사이트]</a>
+<a style="color : black;" href="index.html">[메인으로]</a>
 </footer>
 </body>
 </html> 
